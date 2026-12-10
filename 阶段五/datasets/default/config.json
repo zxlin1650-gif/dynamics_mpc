@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generation": {
+    "width": 7,
+    "height": 7,
+    "train_samples": 6000,
+    "test_samples": 1200,
+    "seed": 42,
+    "episode_length": 50,
+    "sampling": "random_walk"
+  },
+  "split_seeds": {
+    "train": 42,
+    "test": 43
+  },
+  "policy": "uniform random action, probability 0.2 each",
+  "reset": "uniform random x and y at each episode start; no goal termination",
+  "coordinates": "origin at bottom-left; UP adds 1 to y; boundary clipping",
+  "action_encoding": {
+    "STAY": 0,
+    "UP": 1,
+    "DOWN": 2,
+    "LEFT": 3,
+    "RIGHT": 4
+  },
+  "input_columns": [
+    "x / (width - 1)",
+    "y / (height - 1)",
+    "action_id"
+  ],
+  "target_columns": [
+    "next_x / (width - 1)",
+    "next_y / (height - 1)"
+  ],
+  "episode_identity": "(split_name, episode_id); IDs restart within each split",
+  "array_fingerprints": {
+    "train": "0f9051e966b19941d72e181e17f6b95fd88a4417d4b3e20ca0b8af3b66c6516e",
+    "test": "60cf6d930c44901a62ebb7d901e224956b506ce3af6bc826ecd5a598ba031380"
+  },
+  "versions": {
+    "python": "3.12.9",
+    "numpy": "2.5.4"
+  },
+  "source_sha256": {
+    "environment.py": "67d158355b98eaae283f130167c6fc50870ae55eb354769d2d66a635a138d5a3",
+    "data.py": "9af2cf9a6f9d96394ff6929c8652497546a1454a9ff57ba83eab0a51814e964e"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "train": {
+    "samples": 6000,
+    "episodes": 120,
+    "action_counts": {
+      "STAY": 1224,
+      "UP": 1190,
+      "DOWN": 1234,
+      "LEFT": 1171,
+      "RIGHT": 1181
+    },
+    "edge_state_samples": 2992,
+    "no_move_samples": 1947,
+    "blocked_move_samples": 723,
+    "unique_states": 49,
+    "unique_state_action_pairs": 245,
+    "possible_state_action_pairs": 245,
+    "state_action_coverage": 1.0
+  },
+  "test": {
+    "samples": 1200,
+    "episodes": 24,
+    "action_counts": {
+      "STAY": 228,
+      "UP": 254,
+      "DOWN": 227,
+      "LEFT": 238,
+      "RIGHT": 253
+    },
+    "edge_state_samples": 564,
+    "no_move_samples": 375,
+    "blocked_move_samples": 147,
+    "unique_states": 49,
+    "unique_state_action_pairs": 238,
+    "possible_state_action_pairs": 245,
+    "state_action_coverage": 0.9714285714285714
+  },
+  "overlap": {
+    "shared_state_action_pairs": 238,
+    "test_pairs_absent_from_train": 0,
+    "meaning": "Separate trajectories; state-action values can repeat across splits."
+  }
+}
